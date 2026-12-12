@@ -12,8 +12,8 @@
     "uptimeYear": "100.00%",
     "time": 565,
     "timeDay": 475,
-    "timeWeek": 546,
-    "timeMonth": 535,
+    "timeWeek": 557,
+    "timeMonth": 533,
     "timeYear": 565,
     "dailyMinutesDown": {}
   },
@@ -30,7 +30,7 @@
     "uptimeYear": "100.00%",
     "time": 557,
     "timeDay": 439,
-    "timeWeek": 550,
+    "timeWeek": 558,
     "timeMonth": 530,
     "timeYear": 557,
     "dailyMinutesDown": {}
@@ -48,7 +48,7 @@
     "uptimeYear": "100.00%",
     "time": 554,
     "timeDay": 469,
-    "timeWeek": 544,
+    "timeWeek": 557,
     "timeMonth": 525,
     "timeYear": 554,
     "dailyMinutesDown": {}
@@ -66,8 +66,8 @@
     "uptimeYear": "100.00%",
     "time": 463,
     "timeDay": 459,
-    "timeWeek": 401,
-    "timeMonth": 423,
+    "timeWeek": 391,
+    "timeMonth": 421,
     "timeYear": 463,
     "dailyMinutesDown": {}
   },
@@ -84,8 +84,8 @@
     "uptimeYear": "99.79%",
     "time": 587,
     "timeDay": 513,
-    "timeWeek": 567,
-    "timeMonth": 539,
+    "timeWeek": 576,
+    "timeMonth": 540,
     "timeYear": 587,
     "dailyMinutesDown": {
       "2026-10-01": 420
@@ -104,7 +104,7 @@
     "uptimeYear": "99.79%",
     "time": 615,
     "timeDay": 464,
-    "timeWeek": 550,
+    "timeWeek": 565,
     "timeMonth": 522,
     "timeYear": 615,
     "dailyMinutesDown": {
@@ -116,17 +116,17 @@
     "url": "https://cdn.redesmoveisfixas.com/health",
     "icon": "https://redesmoveisfixas.com/res/icon.svg",
     "slug": "cdn-tiles",
-    "status": "up",
-    "uptime": "95.51%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "95.53%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "95.51%",
-    "time": 265,
-    "timeDay": 149,
-    "timeWeek": 248,
-    "timeMonth": 220,
-    "timeYear": 265,
+    "uptimeYear": "95.53%",
+    "time": 264,
+    "timeDay": 103,
+    "timeWeek": 220,
+    "timeMonth": 214,
+    "timeYear": 264,
     "dailyMinutesDown": {
       "2026-07-30": 1109,
       "2026-07-29": 121,
@@ -149,7 +149,8 @@
       "2026-09-02": 159,
       "2026-09-03": 94,
       "2026-09-04": 77,
-      "2026-09-05": 29
+      "2026-09-05": 29,
+      "2026-12-12": 0
     }
   },
   {
@@ -165,8 +166,8 @@
     "uptimeYear": "99.87%",
     "time": 556,
     "timeDay": 437,
-    "timeWeek": 538,
-    "timeMonth": 542,
+    "timeWeek": 550,
+    "timeMonth": 541,
     "timeYear": 556,
     "dailyMinutesDown": {
       "2026-07-28": 269
