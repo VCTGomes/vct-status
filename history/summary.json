@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 564,
-    "timeDay": 444,
-    "timeWeek": 541,
-    "timeMonth": 530,
-    "timeYear": 564,
+    "time": 563,
+    "timeDay": 516,
+    "timeWeek": 551,
+    "timeMonth": 538,
+    "timeYear": 563,
     "dailyMinutesDown": {}
   },
   {
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 556,
-    "timeDay": 419,
-    "timeWeek": 538,
-    "timeMonth": 526,
-    "timeYear": 556,
+    "time": 555,
+    "timeDay": 460,
+    "timeWeek": 542,
+    "timeMonth": 525,
+    "timeYear": 555,
     "dailyMinutesDown": {}
   },
   {
@@ -47,9 +47,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 553,
-    "timeDay": 433,
-    "timeWeek": 540,
-    "timeMonth": 522,
+    "timeDay": 487,
+    "timeWeek": 549,
+    "timeMonth": 521,
     "timeYear": 553,
     "dailyMinutesDown": {}
   },
@@ -64,11 +64,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 463,
-    "timeDay": 383,
-    "timeWeek": 390,
-    "timeMonth": 420,
-    "timeYear": 463,
+    "time": 462,
+    "timeDay": 416,
+    "timeWeek": 388,
+    "timeMonth": 419,
+    "timeYear": 462,
     "dailyMinutesDown": {}
   },
   {
@@ -83,9 +83,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.79%",
     "time": 586,
-    "timeDay": 466,
-    "timeWeek": 560,
-    "timeMonth": 538,
+    "timeDay": 476,
+    "timeWeek": 565,
+    "timeMonth": 536,
     "timeYear": 586,
     "dailyMinutesDown": {
       "2026-10-01": 420
@@ -102,11 +102,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.79%",
-    "time": 614,
-    "timeDay": 453,
-    "timeWeek": 549,
-    "timeMonth": 520,
-    "timeYear": 614,
+    "time": 613,
+    "timeDay": 519,
+    "timeWeek": 558,
+    "timeMonth": 519,
+    "timeYear": 613,
     "dailyMinutesDown": {
       "2026-10-01": 420
     }
@@ -117,16 +117,16 @@
     "icon": "https://redesmoveisfixas.com/res/icon.svg",
     "slug": "cdn-tiles",
     "status": "down",
-    "uptime": "95.31%",
-    "uptimeDay": "68.44%",
-    "uptimeWeek": "95.49%",
-    "uptimeMonth": "98.96%",
-    "uptimeYear": "95.31%",
-    "time": 263,
-    "timeDay": 54,
-    "timeWeek": 199,
-    "timeMonth": 209,
-    "timeYear": 263,
+    "uptime": "94.69%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "82.16%",
+    "uptimeMonth": "95.90%",
+    "uptimeYear": "94.69%",
+    "time": 261,
+    "timeDay": 62,
+    "timeWeek": 195,
+    "timeMonth": 200,
+    "timeYear": 261,
     "dailyMinutesDown": {
       "2026-07-30": 1109,
       "2026-07-29": 121,
@@ -150,7 +150,8 @@
       "2026-09-03": 94,
       "2026-09-04": 77,
       "2026-09-05": 29,
-      "2026-12-12": 454
+      "2026-12-13": 761,
+      "2026-12-12": 1036
     }
   },
   {
@@ -164,11 +165,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.87%",
-    "time": 556,
-    "timeDay": 459,
-    "timeWeek": 537,
+    "time": 555,
+    "timeDay": 470,
+    "timeWeek": 541,
     "timeMonth": 538,
-    "timeYear": 556,
+    "timeYear": 555,
     "dailyMinutesDown": {
       "2026-07-28": 269
     }
