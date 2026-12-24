@@ -53,9 +53,18 @@ const observations = (slug) => {
   for (const line of out.split("\n")) {
     if (!line.trim()) continue;
     const tab = line.indexOf("\t");
-    const status = parseStatus(line.slice(tab + 1));
+    const subject = line.slice(tab + 1);
+    const at = Number(line.slice(0, tab)) * 1000;
+    // Após a migração para a Oracle, a regra antiga ainda exigia o Worker da Cloudflare.
+    // Corrige só os HTTP 200 abaixo do limite de 3 s, mantendo os 503 do incidente #19.
+    const oracle =
+      slug === "cdn-tiles" &&
+      at >= Date.parse("2026-12-14T01:22:24Z") &&
+      at <= Date.parse("2026-12-24T02:58:42Z") &&
+      /^🟨 Tiles CDN \(principal\) is degraded \(200 in (\d+) ms\)/.exec(subject);
+    const status = oracle && Number(oracle[1]) < 3000 ? "up" : parseStatus(subject);
     if (!status) continue;
-    result.push({ at: Number(line.slice(0, tab)) * 1000, status });
+    result.push({ at, status });
   }
   return result;
 };
